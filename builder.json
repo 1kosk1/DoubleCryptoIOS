@@ -1,0 +1,18 @@
+{
+  "project": "DoubleCryptoIOS",
+  "platform": "ios",
+  "github": {
+    "owner": "1kosk1",
+    "repo": "DoubleCryptoIOS"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {},
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
